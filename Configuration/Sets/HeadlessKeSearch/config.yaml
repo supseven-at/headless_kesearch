@@ -1,0 +1,9 @@
+name: friendsoftypo3headless/headless-kesearch
+label: Headlexx Ke-Search
+settings:
+  website:
+    background:
+      color: '#386492'
+dependencies:
+  - tpwd/ke_search
+  - friendsoftypo3/headless
