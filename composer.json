@@ -2,7 +2,6 @@
   "name": "friendsoftypo3headless/headless-kesearch",
   "type": "typo3-cms-extension",
   "description": "This extension provides integration with ke_search to output content from TYPO3 in JSON format.",
-  "version": "1.0.3",
   "keywords": [
     "TYPO3",
     "headless",
@@ -25,14 +24,14 @@
     }
   ],
   "require": {
-    "typo3/cms-core": "^10.4 || ^11.5"
+    "typo3/cms-core": "^13.4"
   },
   "require-dev": {
     "helmich/typo3-typoscript-lint": "^2.5"
   },
   "suggest": {
-    "tpwd/ke_search": "^4.2",
-    "friendsoftypo3/headless": "^2.6 || ^3.0"
+    "tpwd/ke_search": "^6.5",
+    "friendsoftypo3/headless": "^4.7"
   },
   "extra": {
      "typo3/cms": {
